@@ -9,7 +9,7 @@ class rowexample extends StatelessWidget {
     return Container(
       height: screenHeight * 0.17575,
       width: double.infinity,
-      color: const Color.fromARGB(198, 65, 50, 1),
+      color: const Color.fromRGBO(45, 158, 211, 1),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.center,
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
